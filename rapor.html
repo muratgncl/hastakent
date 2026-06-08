@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hastakent Proje Açıklama Raporu</title>
+    <style>
+        @page { size: A4; margin: 16mm; }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #e8eef2; color: #172f3a; font-family: Arial, Helvetica, sans-serif; line-height: 1.48; }
+        .page { width: 210mm; min-height: 297mm; margin: 0 auto 10px; padding: 16mm; background: #fff; page-break-after: always; overflow: hidden; }
+        h1, h2, h3 { color: #0e637d; margin: 0 0 10px; }
+        h1 { font-size: 27px; line-height: 1.1; }
+        h2 { font-size: 22px; border-bottom: 2px solid #b9e5d6; padding-bottom: 7px; }
+        h3 { font-size: 16px; margin-top: 14px; color: #047857; }
+        p { margin: 0 0 10px; text-align: justify; font-size: 13.2px; }
+        ul, ol { margin: 8px 0 0; padding-left: 20px; font-size: 13.2px; }
+        li { margin-bottom: 6px; }
+        table { width: 100%; border-collapse: collapse; margin: 10px 0; font-size: 12.3px; }
+        th, td { border: 1px solid #cddde3; padding: 7px; vertical-align: top; }
+        th { background: #e8f6fb; color: #14323d; }
+        pre { white-space: pre-wrap; background: #f4f8fa; border: 1px solid #d7e8ed; border-radius: 6px; padding: 10px; font-size: 11px; }
+        .meta { color: #60727a; font-size: 12px; margin-bottom: 12px; }
+        .cover-box { border: 1px solid #cde3ea; background: #f7fbfc; border-radius: 8px; padding: 14px; margin-top: 18px; }
+        .flow { display: grid; grid-template-columns: 1fr 22px 1fr 22px 1fr; gap: 8px; align-items: center; margin: 12px 0; }
+        .box { border: 1px solid #a8dccc; background: #eefaf7; border-radius: 6px; padding: 10px; text-align: center; font-weight: bold; font-size: 12px; }
+        .arrow { text-align: center; color: #0f5f7a; font-weight: bold; }
+        .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+        figure { margin: 0; border: 1px solid #d7e8ed; border-radius: 7px; padding: 8px; background: #fbfdfe; }
+        figure img { width: 100%; height: 88mm; object-fit: cover; object-position: top; display: block; border-radius: 5px; }
+        figcaption { font-size: 11.5px; color: #516a73; margin-top: 6px; }
+        .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+        @media print { body { background: #fff; } .page { margin: 0; } }
+    </style>
+</head>
+<body>
+    <section class="page">
+        <h1>Hastakent Hastane Yönetim ve Randevu Sistemi</h1>
+        <div class="meta">Sayfa 4 - Proje Başlığı, Problem Tanımı, Amaç ve Hedef Kitle</div>
+        <div class="cover-box">
+            <p><strong>Proje başlığı:</strong> Hastakent Hastane Yönetim ve Randevu Sistemi</p>
+            <p><strong>Yazar:</strong> Murat Gencel - 2303013052</p>
+            <p><strong>Bölüm / Sınıf:</strong> Yazılım Mühendisliği - 3. sınıf</p>
+            <p><strong>E-posta:</strong> murat.gencel5255@icloud.com</p>
+            <p><strong>Ders:</strong> İnternet ve Web Programlama I</p>
+        </div>
+        <h2>Problem Tanımı</h2>
+        <p>Hastanelerde hasta kaydı, doktor seçimi, randevu planlama, tahlil sonucu takibi ve doktor-hasta iletişimi birden fazla kanal üzerinden yürütüldüğünde veri bütünlüğü ve kullanıcı deneyimi zayıflar. Kağıt tabanlı veya manuel takip edilen randevular çakışmalara, bekleme sürelerinin artmasına ve geçmiş sağlık kayıtlarına erişimde gecikmelere neden olur.</p>
+        <p>Hastakent projesi bu problemi web tabanlı bir sistemle ele alır. Sistem; hastaların kayıt oluşturması, giriş yapması, hastane/bölüm/doktor seçerek randevu alması, geçmiş ve gelecek randevularını takip etmesi, doktorların hasta işlemlerini yönetmesi ve teknisyenlerin tahlil sonuçlarını sisteme işlemesi için geliştirilmiştir.</p>
+        <h3>Amaç ve Hedef Kitle</h3>
+        <p>Projenin amacı, hastane hizmetlerinin temel dijital iş akışlarını tek bir platformda toplamaktır. Hedef kitle; hastalar, doktorlar, laboratuvar/teknik personel ve hastane yönetim süreçlerinde görev alan kullanıcılardır. Gerçek hayatta özel hastaneler, poliklinikler ve eğitim amaçlı sağlık bilgi sistemi prototipleri için kullanılabilir.</p>
+    </section>
+
+    <section class="page">
+        <h2>Kullanılan Teknolojiler</h2>
+        <div class="meta">Sayfa 5</div>
+        <table>
+            <thead><tr><th>Teknoloji</th><th>Projede Rolü</th><th>Kullanım Gerekçesi</th></tr></thead>
+            <tbody>
+                <tr><td>HTML5</td><td>Ana sayfalar, kayıt/giriş formları, randevu ve bilgi ekranları</td><td>Semantik, tarayıcı uyumlu ve erişilebilir sayfa yapısı sağlar.</td></tr>
+                <tr><td>CSS3</td><td>Hastane temalı arayüz, responsive düzen, kartlar, menüler ve formlar</td><td>Harici framework olmadan modern ve sürdürülebilir tasarım yapılmasını sağlar.</td></tr>
+                <tr><td>JavaScript</td><td>Randevu seçimlerinde dinamik hastane-bölüm-doktor akışı, saat doluluk kontrolleri, modal işlemleri</td><td>Kullanıcının sayfa yenilemeden anlık geri bildirim almasını sağlar.</td></tr>
+                <tr><td>PHP</td><td>Session yönetimi, form işleme, randevu kaydetme, mesajlaşma, tahlil ve rapor işlemleri</td><td>XAMPP ortamında backend geliştirme için uygundur ve SQL Server bağlantısı destekler.</td></tr>
+                <tr><td>Microsoft SQL Server</td><td>Hastane, bölüm, doktor, hasta, randevu, tahlil, reçete ve mesaj verileri</td><td>İlişkisel veri bütünlüğü ve sorgulanabilirlik sağlar.</td></tr>
+                <tr><td>PHPMailer / TCPDF</td><td>Şifre işlemleri ve rapor çıktıları için destek kütüphaneleri</td><td>Gerçek sistemlerde ihtiyaç duyulan bildirim ve PDF üretimi altyapısı sunar.</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="page">
+        <h2>Sistem Genel Yapısı</h2>
+        <div class="meta">Sayfa 6</div>
+        <p>Sistem katmanlı mimari yaklaşımıyla incelenebilir. Kullanıcı arayüzü HTML, CSS ve JavaScript dosyalarından oluşur. İş mantığı PHP dosyalarında yer alır. Veri katmanında ise `hastakent.sql` içinde tanımlanan ilişkisel tablolar kullanılır.</p>
+        <table>
+            <thead><tr><th>Katman</th><th>Bileşenler</th><th>Açıklama</th></tr></thead>
+            <tbody>
+                <tr><td>UI Katmanı</td><td>index.html, hastakentonline.php, randevu.php, doktoranasayfa.php, teknisyenanasayfa.php</td><td>Kullanıcının gördüğü sayfalar ve etkileşim alanlarıdır.</td></tr>
+                <tr><td>İş Mantığı</td><td>kayit.php, girisyap.php, randevu_kaydet.php, iptal.php, tahlil_iste.php, mesajgonder.php</td><td>Formlardan gelen veriyi doğrular, session bilgisini kullanır ve iş kurallarını uygular.</td></tr>
+                <tr><td>Veri Katmanı</td><td>hastaneler, bolumler, doktorlar, hastalar, randevular, tahliller, receteler, mesajlar</td><td>Kalıcı verinin ilişkisel olarak saklandığı tablolardır.</td></tr>
+            </tbody>
+        </table>
+        <p>Veri akışında kullanıcı önce arayüzden seçim yapar; JavaScript ilgili PHP uç noktalarına istek gönderir; PHP SQL Server üzerinde sorgu çalıştırır ve sonuç tekrar arayüze yansıtılır.</p>
+    </section>
+
+    <section class="page">
+        <h2>Genel Sayfa Yapısı</h2>
+        <div class="meta">Sayfa 7</div>
+        <table>
+            <thead><tr><th>Sayfa / Dosya</th><th>İşlev</th></tr></thead>
+            <tbody>
+                <tr><td>index.html</td><td>Kurumsal ana sayfa, hastane tanıtımı, navigasyon ve içerik yönlendirmeleri</td></tr>
+                <tr><td>kayit.html / kayit.php</td><td>Hasta kullanıcı kaydı ve hasta tablosuna veri ekleme</td></tr>
+                <tr><td>girisyap.html / girisyap.php</td><td>Kullanıcı kimlik doğrulama ve role göre yönlendirme</td></tr>
+                <tr><td>hastakentonline.php</td><td>Hasta paneli, randevu ve sağlık geçmişi özeti</td></tr>
+                <tr><td>randevu.php / goruntulu.php</td><td>Hastane veya görüntülü görüşme randevusu alma</td></tr>
+                <tr><td>girissizrandevu.php</td><td>Giriş yapmadan hızlı randevu oluşturma</td></tr>
+                <tr><td>doktoranasayfa.php</td><td>Doktorun randevu, hasta, reçete ve tahlil işlemlerini yönetmesi</td></tr>
+                <tr><td>teknisyenanasayfa.php</td><td>Tahlil isteklerinin görüntülenmesi ve sonuç ekleme</td></tr>
+                <tr><td>mesajlasma.php</td><td>Hasta-doktor iletişimi ve mesaj geçmişi</td></tr>
+            </tbody>
+        </table>
+        <p>Sayfalar arasında ortak tema, logo, navigasyon ve kart tabanlı düzen korunarak kullanıcıya tutarlı bir deneyim sunulmuştur.</p>
+    </section>
+
+    <section class="page">
+        <h2>Sistem Mimarisi ve Kullanıcı Akışı</h2>
+        <div class="meta">Sayfa 8</div>
+        <div class="flow">
+            <div class="box">Kullanıcı arayüzü</div><div class="arrow">→</div>
+            <div class="box">PHP iş mantığı</div><div class="arrow">→</div>
+            <div class="box">SQL Server veri katmanı</div>
+        </div>
+        <div class="flow">
+            <div class="box">Hasta giriş yapar</div><div class="arrow">→</div>
+            <div class="box">Hastane/bölüm/doktor seçer</div><div class="arrow">→</div>
+            <div class="box">Randevu kaydedilir</div>
+        </div>
+        <ol>
+            <li>Kullanıcı sisteme kayıt olur veya mevcut hesabıyla giriş yapar.</li>
+            <li>Randevu sayfasında hastane seçimi yapılınca bölümler dinamik olarak getirilir.</li>
+            <li>Bölüm seçimi sonrası ilgili doktor kartları listelenir.</li>
+            <li>Tarih ve saat seçildiğinde dolu saatler devre dışı bırakılır.</li>
+            <li>Form gönderildiğinde PHP çakışma kontrolü yapar ve randevuyu `randevular` tablosuna kaydeder.</li>
+        </ol>
+        <p>Bu akış, UI - iş mantığı - veri katmanı ayrımını temel düzeyde uygular ve kullanıcıya hatalı seçimleri azaltan dinamik bir deneyim sunar.</p>
+    </section>
+
+    <section class="page">
+        <h2>Arayüz Tasarımı ve UI/UX</h2>
+        <div class="meta">Sayfa 9</div>
+        <p>Arayüzde hastane temasına uygun mavi, beyaz ve vurgu rengi olarak sıcak tonlar kullanılmıştır. Ana sayfa tanıtım odaklı, online panel ise işlem odaklıdır. Formlarda açık etiketler, seçim kutuları ve kart tabanlı doktor gösterimi tercih edilmiştir.</p>
+        <p>Kullanılabilirlik açısından randevu akışı adım adım tasarlanmıştır: önce hastane, sonra bölüm, sonra doktor ve son olarak gün/saat seçimi yapılır. Yanlış veya eksik seçimlerde kullanıcı uyarılır. Responsive yapı sayesinde ana sayfa, giriş ekranı ve randevu ekranları mobil cihazlarda da kullanılabilir.</p>
+        <div class="shots">
+            <figure>
+                <img src="rapor_assets/anasayfa.png" alt="Ana sayfa ekran görüntüsü">
+                <figcaption>Ana sayfa: kurumsal tanıtım, navigasyon ve hastane temalı görsel yapı.</figcaption>
+            </figure>
+            <figure>
+                <img src="rapor_assets/randevu.png" alt="Randevu ekran görüntüsü">
+                <figcaption>Randevu ekranı: hasta bilgisi, hastane/bölüm/doktor seçimi ve saat alanları.</figcaption>
+            </figure>
+        </div>
+    </section>
+
+    <section class="page">
+        <h2>Veri Yapısı ve Dinamik İşlemler</h2>
+        <div class="meta">Sayfa 10</div>
+        <p>Projede veri yapısı SQL Server üzerinde ilişkisel tablolarla kurulmuştur. Ana tablolar arasında `kullanicilar`, `hastalar`, `hastaneler`, `bolumler`, `doktorlar`, `randevular`, `tahliller`, `tahlil_sonuclari`, `receteler` ve `mesajlar` bulunur.</p>
+<pre>randevular:
+- randevu_id
+- tc_no
+- doktor_id
+- hastane_id
+- bolum_id
+- randevu_tarih
+- randevu_saat
+- randevu_turu
+- randevu_durumu</pre>
+        <p>Dinamik içerik üretimi `fetch` istekleriyle desteklenir. `hastane_getir.php` hastaneleri, `bolum_getir.php` seçilen hastaneye bağlı bölümleri, `doktor_getir.php` seçilen bölüme bağlı doktorları getirir. `gun_getir.php` mevcut randevuları JSON formatında döndürerek dolu gün ve saatlerin arayüzde pasifleştirilmesini sağlar.</p>
+        <p>Form işlemlerinde hem HTML pattern/required kontrolleri hem de PHP tarafında zorunlu alan, geçmiş tarih ve çakışan randevu kontrolleri uygulanır.</p>
+    </section>
+
+    <section class="page">
+        <h2>Karşılaşılan Zorluklar ve Çözüm Yaklaşımları</h2>
+        <div class="meta">Sayfa 11</div>
+        <table>
+            <thead><tr><th>Zorluk</th><th>Çözüm</th></tr></thead>
+            <tbody>
+                <tr><td>Hastane, bölüm ve doktor verilerinin birbirine bağlı seçilmesi</td><td>JavaScript `fetch` ile kademeli seçim akışı kuruldu.</td></tr>
+                <tr><td>Aynı doktor için aynı saat aralığında randevu çakışması</td><td>`randevu_kaydet.php` içinde doktor, tarih ve saat bazlı sorgu ile kontrol yapıldı.</td></tr>
+                <tr><td>Farklı kullanıcı rolleri için farklı ekran ihtiyacı</td><td>Session ve rol bilgisiyle hasta, doktor ve teknisyen panelleri ayrıldı.</td></tr>
+                <tr><td>Tahlil, reçete ve mesaj gibi sağlık kayıtlarının ilişkilendirilmesi</td><td>TC no, doktor id ve tahlil id alanlarıyla ilişkisel veri modeli kuruldu.</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="page">
+        <h2>Test Süreçleri ve Senaryoları</h2>
+        <div class="meta">Sayfa 12</div>
+        <table>
+            <thead><tr><th>Test Senaryosu</th><th>Beklenen Sonuç</th></tr></thead>
+            <tbody>
+                <tr><td>Kayıt formunda eksik alan bırakılması</td><td>Kayıt yapılmaz, kullanıcı eksik alanı tamamlamaya yönlendirilir.</td></tr>
+                <tr><td>Yanlış kullanıcı bilgisiyle giriş yapılması</td><td>Oturum açılmaz ve kullanıcı giriş ekranında kalır.</td></tr>
+                <tr><td>Hastane seçildikten sonra bölüm listesinin gelmesi</td><td>Seçilen hastaneye bağlı bölümler listelenir.</td></tr>
+                <tr><td>Dolu randevu saatinin seçilmesi</td><td>Saat arayüzde pasif olur veya sunucu tarafında kayıt reddedilir.</td></tr>
+                <tr><td>Doktorun reçete veya tahlil isteği eklemesi</td><td>İlgili hasta kaydıyla ilişkilendirilmiş veri oluşturulur.</td></tr>
+                <tr><td>Mobil ekranda ana sayfa ve randevu formu açılması</td><td>İçerik taşmadan okunabilir ve kullanılabilir kalır.</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="page">
+        <h2>Geliştirilebilecek Yönler ve Sonuç</h2>
+        <div class="meta">Sayfa 13</div>
+        <div class="two-col">
+            <div>
+                <h3>Future Work</h3>
+                <ul>
+                    <li>Rol bazlı yetkilendirme daha ayrıntılı hale getirilebilir.</li>
+                    <li>Randevu hatırlatma için SMS/e-posta bildirimi eklenebilir.</li>
+                    <li>Admin paneli ile hastane, bölüm ve doktor yönetimi genişletilebilir.</li>
+                    <li>Veri girişleri için daha kapsamlı sunucu tarafı doğrulama uygulanabilir.</li>
+                    <li>Mobil uygulama veya PWA desteği geliştirilebilir.</li>
+                    <li>Raporlama ekranlarıyla randevu yoğunluğu analiz edilebilir.</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Sonuç</h3>
+                <p>Hastakent projesi, hastane yönetim süreçlerini web tabanlı bir sistemde birleştiren kapsamlı bir uygulamadır. Hasta kayıt, randevu, doktor paneli, teknisyen paneli, tahlil, reçete ve mesajlaşma modülleriyle gerçek hayattaki sağlık bilgi sistemi ihtiyaçlarının temelini temsil eder.</p>
+                <p>Proje geliştirme sürecinde frontend tasarımı, PHP tabanlı iş mantığı, SQL Server veri modeli, session yönetimi ve dinamik JavaScript etkileşimleri birlikte kullanılmıştır. Bu yönüyle sistem, ders kapsamında beklenen uçtan uca web uygulaması yaklaşımını karşılamaktadır.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>

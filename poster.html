@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hastakent A3 Proje Posteri</title>
+    <style>
+        @page { size: A3 landscape; margin: 0; }
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            background: #e8eef2;
+            color: #18323d;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .poster {
+            width: 420mm;
+            height: 297mm;
+            margin: 0 auto;
+            padding: 11mm;
+            background: #f7fbfc;
+            display: grid;
+            grid-template-columns: 1.05fr 1.15fr 1.05fr;
+            grid-template-rows: 34mm 1fr 1fr 33mm;
+            gap: 7mm;
+        }
+        .header, .panel, .footer {
+            background: #fff;
+            border: .8mm solid #d6e5e7;
+            border-radius: 4mm;
+            box-shadow: 0 3mm 10mm rgba(11, 47, 58, .08);
+        }
+        .header {
+            grid-column: 1 / -1;
+            display: grid;
+            grid-template-columns: 1.1fr 2.2fr 1.5fr;
+            align-items: center;
+            padding: 5mm 8mm;
+            border-color: #b9e5d6;
+        }
+        .course {
+            color: #0e7490;
+            font-size: 15pt;
+            font-weight: 800;
+            line-height: 1.25;
+        }
+        .faculty {
+            margin-top: 2mm;
+            color: #60737a;
+            font-size: 10.5pt;
+            font-weight: 700;
+        }
+        .title {
+            text-align: center;
+        }
+        .title h1 {
+            margin: 0;
+            color: #0b5f73;
+            font-size: 27pt;
+            line-height: 1.05;
+        }
+        .title p {
+            margin: 1mm 0 0;
+            color: #047857;
+            font-size: 12pt;
+            font-weight: 800;
+        }
+        .author {
+            color: #244853;
+            font-size: 9.8pt;
+            line-height: 1.35;
+            text-align: right;
+        }
+        .author strong {
+            color: #0b5f73;
+        }
+        .panel {
+            padding: 5.5mm;
+            overflow: hidden;
+        }
+        h2 {
+            margin: 0 0 3.5mm;
+            color: #047857;
+            font-size: 17pt;
+            border-bottom: .6mm solid #c4ecd9;
+            padding-bottom: 2mm;
+        }
+        p, li {
+            font-size: 10.6pt;
+            line-height: 1.38;
+        }
+        p { margin: 0 0 3mm; }
+        ul { margin: 2mm 0 0; padding-left: 5mm; }
+        li { margin-bottom: 1.8mm; }
+        .visual-main {
+            grid-row: span 2;
+        }
+        .shots {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3.5mm;
+            margin-top: 3mm;
+        }
+        figure {
+            margin: 0;
+            background: #f4fafa;
+            border: .45mm solid #d6e5e7;
+            border-radius: 3mm;
+            padding: 2.5mm;
+        }
+        figure img {
+            width: 100%;
+            height: 49mm;
+            object-fit: cover;
+            object-position: top;
+            display: block;
+            border-radius: 2mm;
+        }
+        figcaption {
+            color: #60737a;
+            font-size: 8.8pt;
+            margin-top: 1.5mm;
+        }
+        .step-row {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2.5mm;
+            margin: 3mm 0;
+        }
+        .step {
+            background: #e8f6fb;
+            border: .45mm solid #b8dfea;
+            border-radius: 3mm;
+            padding: 2mm;
+            text-align: center;
+            color: #0b5f73;
+            font-size: 9.4pt;
+            font-weight: 800;
+            min-height: 17mm;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .tech-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2mm;
+            font-size: 8.8pt;
+        }
+        .tech-table th,
+        .tech-table td {
+            border: .35mm solid #d6e5e7;
+            padding: 1.35mm;
+            text-align: left;
+        }
+        .tech-table th {
+            background: #e8f6fb;
+            color: #0b5f73;
+        }
+        .metric-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 3mm;
+            margin-top: 3mm;
+        }
+        .metric {
+            background: #eefaf7;
+            border: .45mm solid #b9e5d6;
+            border-radius: 3mm;
+            padding: 3mm;
+            color: #0f513d;
+            font-weight: 800;
+            text-align: center;
+            font-size: 10pt;
+        }
+        .footer {
+            grid-column: 1 / -1;
+            padding: 4.5mm 7mm;
+            display: grid;
+            grid-template-columns: 1.2fr 2fr 1.2fr;
+            gap: 6mm;
+            align-items: start;
+        }
+        .footer h2 {
+            font-size: 13pt;
+            margin-bottom: 2mm;
+        }
+        .footer p,
+        .footer li {
+            font-size: 9.4pt;
+            line-height: 1.32;
+        }
+        @media print {
+            body { background: #fff; }
+            .poster { margin: 0; }
+        }
+    </style>
+</head>
+<body>
+    <main class="poster">
+        <section class="header">
+            <div>
+                <div class="course">İNTERNET VE WEB PROGRAMLAMA I<br>PROJELERİ</div>
+                <div class="faculty">Mühendislik - Mimarlık Fakültesi</div>
+            </div>
+            <div class="title">
+                <h1>Hastakent Hastane Yönetim ve Randevu Sistemi</h1>
+                <p>Yazılım Mühendisliği Bölümü</p>
+            </div>
+            <div class="author">
+                <strong>Yazar:</strong> Murat Gencel<br>
+                <strong>Öğrenci No:</strong> 2303013052<br>
+                <strong>Bölüm:</strong> Yazılım Mühendisliği<br>
+                <strong>Sınıf:</strong> 3. sınıf<br>
+                <strong>E-posta:</strong> murat.gencel5255@icloud.com
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Giriş ve Amaç</h2>
+            <p>Hastanelerde randevu, hasta kaydı, doktor takibi, tahlil ve mesajlaşma süreçlerinin farklı kanallarda yürütülmesi veri karmaşasına ve zaman kaybına neden olur.</p>
+            <p>Hastakent projesinin amacı; hasta, doktor ve teknik personel süreçlerini tek bir web sistemi üzerinde toplayarak randevu alma, kayıt yönetimi ve sağlık işlemlerini daha erişilebilir hale getirmektir.</p>
+            <ul>
+                <li>Hedef kitle: hastalar, doktorlar ve teknisyenler.</li>
+                <li>Çözüm: PHP ve SQL Server tabanlı web uygulaması.</li>
+                <li>Katkı: Dinamik randevu akışı ve rol bazlı panel yapısı.</li>
+            </ul>
+        </section>
+
+        <section class="panel visual-main">
+            <h2>Uygulamadan Görseller</h2>
+            <div class="shots">
+                <figure>
+                    <img src="rapor_assets/anasayfa.png" alt="Hastakent ana sayfa">
+                    <figcaption>Ana sayfa ve kurumsal hastane tanıtımı</figcaption>
+                </figure>
+                <figure>
+                    <img src="rapor_assets/randevu.png" alt="Randevu alma ekranı">
+                    <figcaption>Girişsiz randevu alma ve form akışı</figcaption>
+                </figure>
+                <figure>
+                    <img src="rapor_assets/doktor-panel.png" alt="Doktor paneli">
+                    <figcaption>Doktor paneli ve randevu takip ekranı</figcaption>
+                </figure>
+                <figure>
+                    <img src="rapor_assets/doktorlar.png" alt="Doktorlar sayfası">
+                    <figcaption>Doktor listesi ve bölüm bazlı içerik</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Method ve Malzemeler</h2>
+            <p>Proje XAMPP ortamında geliştirilmiş; arayüz HTML, CSS ve JavaScript ile, iş mantığı PHP ile, veri yönetimi ise Microsoft SQL Server ile oluşturulmuştur.</p>
+            <div class="step-row">
+                <div class="step">Step 1<br>Sayfa yapısı</div>
+                <div class="step">Step 2<br>Arayüz tasarımı</div>
+                <div class="step">Step 3<br>PHP & veri akışı</div>
+                <div class="step">Step 4<br>Test ve düzeltme</div>
+            </div>
+            <table class="tech-table">
+                <thead><tr><th>Araç</th><th>Projedeki Görev</th></tr></thead>
+                <tbody>
+                    <tr><td>HTML5 / CSS3</td><td>Sayfa iskeleti, responsive tasarım</td></tr>
+                    <tr><td>JavaScript</td><td>Dinamik seçimler, modal ve form etkileşimleri</td></tr>
+                    <tr><td>PHP</td><td>Session, form işleme, iş kuralları</td></tr>
+                    <tr><td>SQL Server</td><td>Hasta, doktor, hastane ve randevu verileri</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="panel">
+            <h2>Uygulama İçeriği</h2>
+            <p>Uygulama; ana sayfa, hastaneler, tıbbi birimler, doktorlar, iletişim, kayıt/giriş, randevu alma, hasta paneli, doktor paneli, teknisyen paneli, tahlil ve mesajlaşma modüllerinden oluşur.</p>
+            <ul>
+                <li>Hastane seçimine göre bölüm listesi dinamik güncellenir.</li>
+                <li>Bölüm seçimine göre doktor kartları ve fotoğrafları listelenir.</li>
+                <li>Randevu saatleri doluluk durumuna göre pasifleştirilir.</li>
+                <li>Doktor panelinde günlük, geçmiş ve gelecek randevular takip edilir.</li>
+                <li>Tahlil ve reçete ekranları sağlık kaydı yönetimini destekler.</li>
+            </ul>
+        </section>
+
+        <section class="panel">
+            <h2>Sonuç</h2>
+            <p>Hastakent, ders kapsamında beklenen uçtan uca web tabanlı sistem yaklaşımını karşılayan, dinamik veri işlemleri ve kullanıcı rolleri içeren bir hastane yönetim prototipidir.</p>
+            <div class="metric-grid">
+                <div class="metric">Responsive arayüz</div>
+                <div class="metric">SQL veri modeli</div>
+                <div class="metric">Rol bazlı paneller</div>
+                <div class="metric">Dinamik randevu akışı</div>
+            </div>
+            <p>Gelecekte SMS/e-posta hatırlatma, gelişmiş admin paneli, PWA desteği ve ayrıntılı raporlama ekranları eklenebilir.</p>
+        </section>
+
+        <section class="footer">
+            <div>
+                <h2>Kaynakça</h2>
+                <ul>
+                    <li>HTML5, CSS3, JavaScript ders notları</li>
+                    <li>PHP ve SQL Server resmi dokümantasyonları</li>
+                    <li>Font Awesome ikon kütüphanesi</li>
+                </ul>
+            </div>
+            <div>
+                <h2>Genel Değerlendirme</h2>
+                <p>Proje; problem tanımı, çözüm tasarımı, uygulama, test ve değerlendirme aşamalarını izleyerek hazırlanmıştır. Arayüz tasarımı, kullanıcı deneyimi, veri yönetimi ve dinamik içerik üretimi bütünleşik biçimde uygulanmıştır.</p>
+            </div>
+            <div>
+                <h2>Ders Bilgisi</h2>
+                <p><strong>Dersin Öğretim Elemanı:</strong><br>Dr. Öğr. Üyesi Ebru İNAN BARUTCU</p>
+                <p><strong>Teslim:</strong> Renkli A3 poster ve proje raporu</p>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

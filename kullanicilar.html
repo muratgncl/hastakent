@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hastakent Hastaneler Listesi</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            margin: 0;
+            background: #f4fafa;
+            color: #102a32;
+            font-family: Inter, "Segoe UI", Arial, sans-serif;
+        }
+
+        .liste-sayfasi {
+            width: min(100% - 32px, 980px);
+            margin: 48px auto;
+        }
+
+        .liste-sayfasi h1 {
+            color: #0e7490;
+            margin-bottom: 8px;
+        }
+
+        .liste-sayfasi p {
+            color: #60737a;
+            line-height: 1.7;
+        }
+
+        .hastane-tablosu {
+            width: 100%;
+            border-collapse: collapse;
+            background: #fff;
+            border: 1px solid #d6e5e7;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 8px 28px rgba(11, 47, 58, .08);
+        }
+
+        .hastane-tablosu th,
+        .hastane-tablosu td {
+            padding: 14px;
+            border-bottom: 1px solid #d6e5e7;
+            text-align: left;
+            vertical-align: top;
+        }
+
+        .hastane-tablosu th {
+            background: #e8f6fb;
+            color: #0b2f3a;
+        }
+
+        .hastane-tablosu tr:last-child td {
+            border-bottom: 0;
+        }
+
+        .hastane-tablosu a {
+            color: #0e7490;
+            font-weight: 700;
+            overflow-wrap: anywhere;
+        }
+
+        @media (max-width: 640px) {
+            .hastane-tablosu,
+            .hastane-tablosu thead,
+            .hastane-tablosu tbody,
+            .hastane-tablosu tr,
+            .hastane-tablosu th,
+            .hastane-tablosu td {
+                display: block;
+                width: 100%;
+            }
+
+            .hastane-tablosu thead {
+                display: none;
+            }
+
+            .hastane-tablosu tr {
+                border-bottom: 1px solid #d6e5e7;
+            }
+
+            .hastane-tablosu td::before {
+                content: attr(data-label);
+                display: block;
+                color: #60737a;
+                font-size: .85rem;
+                font-weight: 700;
+                margin-bottom: 4px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <main class="liste-sayfasi">
+        <h1>Hastakent Hastaneler Listesi</h1>
+        <p>Hastakent projesinde kullanılan hastane sayfalarına hızlı erişim listesi.</p>
+
+        <table class="hastane-tablosu">
+            <thead>
+                <tr>
+                    <th>Hastane Adı</th>
+                    <th>Adres</th>
+                    <th>Telefon</th>
+                    <th>Sayfa</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td data-label="Hastane Adı">Bayrampaşa Hastakent Mega Hastanesi</td>
+                    <td data-label="Adres">Kocatepe, Paşa Cd, 34045 Bayrampaşa/İstanbul</td>
+                    <td data-label="Telefon">+90 212 555 1234</td>
+                    <td data-label="Sayfa"><a href="bayrampasa.html">Detayları gör</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Hastane Adı">Sarıyer Hastakent Hastanesi</td>
+                    <td data-label="Adres">Darüşşafaka, Büyükdere Cd. No:198, Sarıyer/İstanbul</td>
+                    <td data-label="Telefon">+90 212 222 4567</td>
+                    <td data-label="Sayfa"><a href="sariyer.html">Detayları gör</a></td>
+                </tr>
+                <tr>
+                    <td data-label="Hastane Adı">Tuzla Hastakent Hastanesi</td>
+                    <td data-label="Adres">D100, Fevzi Çakmak, Eski Karakol Sk. No:9, Tuzla/İstanbul</td>
+                    <td data-label="Telefon">+90 216 555 9876</td>
+                    <td data-label="Sayfa"><a href="tuzla.html">Detayları gör</a></td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+</body>
+</html>
